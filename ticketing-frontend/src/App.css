@@ -1,0 +1,14 @@
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(10, 40px);
+  gap: 5px;
+}
+.seat {
+  border: 1px solid black;
+  padding: 10px;
+  cursor: pointer;
+  text-align: center;
+}
+.seat.booked { background: red; }
+.seat.selected { background: lightblue; }
