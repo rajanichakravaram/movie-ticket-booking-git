@@ -32,22 +32,50 @@ movie-ticket-booking/
 
 ---
 
-## ⚙️ Prerequisites
+## 📥 How to Download and Run This Project (ZIP Method)
 
-Make sure the following are already installed:
-- Java 8 or above
-- Maven
-- Node.js (includes npm)
+This section is for users who want to download the project as a ZIP file and run it without using Git.
 
-No additional tools or downloads are required.
+---
+
+### 1️⃣ Download Project as ZIP
+
+1. Open this GitHub repository in your browser
+2. Click the green **Code** button
+3. Select **Download ZIP**
+4. Save the ZIP file on your computer
+
+---
+
+### 2️⃣ Extract the ZIP File
+
+1. Right-click the downloaded ZIP file
+2. Click **Extract All**
+3. Choose a location (for example: Documents)
+4. Click **Extract**
+
+After extraction, you will see a folder named:
+
+movie-ticket-booking/
+
+This folder is your project root.
+
+---
+
+### 3️⃣ Open Terminal / Command Prompt
+
+#### On Windows:
+1. Open the extracted project folder
+2. Hold **Shift + Right Click**
+3. Select **Open Command Prompt here** or **Open PowerShell here**
 
 ---
 
 ## ▶️ How to Run the Project
 
-### 1️⃣ Run Backend (Spring Boot)
+### 4️⃣ Run Backend (Spring Boot)
 
-Open terminal and run:
+In the terminal, run:
 
 cd backend
 mvn spring-boot:run
@@ -55,11 +83,13 @@ mvn spring-boot:run
 Backend will start at:
 http://localhost:8080
 
+Keep this terminal open.
+
 ---
 
-### 2️⃣ Run Frontend (React)
+### 5️⃣ Run Frontend (React)
 
-Open a new terminal and run:
+Open a new terminal window in the same project root folder and run:
 
 cd frontend
 npm install
@@ -70,10 +100,24 @@ http://localhost:3000
 
 ---
 
-## 🔗 Application URLs
+### 6️⃣ Access the Application
 
-Backend API : http://localhost:8080  
-Frontend UI : http://localhost:3000
+Open your browser and go to:
+
+http://localhost:3000
+
+The Movie Ticket Booking application is now running.
+
+---
+
+## ⚙️ Prerequisites
+
+Make sure the following are already installed:
+- Java 8 or above
+- Maven
+- Node.js (includes npm)
+
+No additional tools or downloads are required.
 
 ---
 
@@ -89,9 +133,9 @@ Frontend UI : http://localhost:3000
 
 ## 🧪 Sample API Endpoints
 
-GET /movies  
-GET /shows/{movieId}  
-POST /bookTicket  
+GET /movies
+GET /shows/{movieId}
+POST /bookTicket
 
 ---
 
@@ -102,16 +146,9 @@ Backend Developer – Java & Spring Boot
 
 ---
 
-## 💬 Interview Ready Description
-
-I developed a Movie Ticket Booking application using Spring Boot for backend services and React for frontend UI.
-The application exposes REST APIs, uses JPA for data persistence, and integrates frontend with backend.
-The project is maintained in GitHub with proper documentation and version control.
-
----
-
 ## 📎 Notes
 
 - Start backend before frontend
-- Database configuration can be changed in application.properties
-- .gitignore is used to avoid committing build files
+- npm install is required only for first-time setup
+- Database configuration can be updated in application.properties
+- node_modules and build files are ignored using .gitignore
